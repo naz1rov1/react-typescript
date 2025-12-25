@@ -1,0 +1,125 @@
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family:  sans-serif;
+
+}
+
+.home-container h1 {
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.search-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.search-filter input,
+.search-filter select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-width: 200px;
+}
+
+.users-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items:center ;
+  justify-content:start ;
+}
+
+.user-card {
+  width: 25%;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  background-color: #fff;
+}
+
+.user-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.user-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.user-card h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.user-card p {
+  margin: 3px 0;
+  color: #555;
+}
+
+.user-card p.email {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.user-detail-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.user-detail-container img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.user-detail-container h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.user-detail-container p {
+
+  color: #555;
+
+}
+
+.user-detail-container p b {
+  color: #333;
+}
+
+.back-button {
+  width: 60px;
+  padding: 8px 15px;
+  background-color: #eee;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.back-button:hover {
+  background-color: #ddd;
+}
